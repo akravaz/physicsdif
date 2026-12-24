@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Интерактивная подготовка к дифференцированному зачёту по физике, 1 семестр ФЭЛ, 2026.">
+  <title>Физика — подготовка к зачёту</title>
+  <link rel="stylesheet" href="styles.css?v=20261221-10">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="mobile-scrim" id="mobileScrim"></div>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" data-action="navigate" data-page="overview" aria-label="На главную">
+        <span class="brand-mark">φ</span>
+        <span class="brand-text"><strong>PHYSICS</strong><small>ФЭЛ · 1 СЕМЕСТР</small></span>
+      </a>
+      <div class="semester-label">ДИФФЕРЕНЦИРОВАННЫЙ ЗАЧЁТ · 2026</div>
+      <nav class="side-nav" id="sideNav" aria-label="Основная навигация"></nav>
+      <div class="sidebar-bottom">
+        <div class="mini-progress-title"><span>Подготовка</span><strong id="sideProgressText">0 / 50</strong></div>
+        <div class="progress-track"><span id="sideProgressBar"></span></div>
+        <p>Прогресс сохраняется в этом браузере.</p>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn menu-btn" id="menuButton" aria-label="Открыть меню">☰</button>
+          <div class="breadcrumbs"><span>УЧЕБНЫЙ ТРЕНАЖЁР</span><b>/</b><strong id="pageCrumb">ОБЗОР</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <button class="search-trigger" data-action="openSearch"><span class="search-glass">⌕</span><span>Поиск по материалам</span><kbd>Ctrl K</kbd></button>
+          <div class="xp-chip"><span class="xp-star">✦</span><strong id="xpCount">0 XP</strong></div>
+        </div>
+      </header>
+
+      <div class="page-wrap" id="mainView" tabindex="-1"></div>
+      <footer class="site-footer">
+        <span>ФИЗИКА · ПОДГОТОВКА К ЗАЧЁТУ</span>
+        <span>50 вопросов · 8 тематических разделов · теория и практика</span><span class="build-stamp">Сборка 2026.12.21-10</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Поиск по материалам">
+      <div class="search-dialog-top">
+        <span class="search-glass">⌕</span>
+        <input id="globalSearch" type="search" placeholder="Найти вопрос, тему или формулу…" autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-hint">Поиск по названиям вопросов, конспектам, развёрнутым ответам и формулам.</div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script>
+    window.MathJax = {
+      startup: { typeset: false },
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']],
+        processEscapes: true,
+        packages: { '[+]': ['ams'] }
+      },
+      svg: {
+        fontCache: 'none',
+        scale: 1,
+        displayAlign: 'center',
+        displayIndent: '0'
+      },
+      options: { enableMenu: false }
+    };
+  </script>
+  <script src="mathjax/tex-svg.js?v=20261221-10"></script>
+  <script src="data.js?v=20261221-10"></script>
+  <script src="app.js?v=20261221-10"></script>
+</body>
+</html>
